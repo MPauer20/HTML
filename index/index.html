@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Como usar o E-mail de Serviço Nacional de Aprendizagem Industrial</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+        header {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 0;
+            text-align: center;
+        }
+        .container {
+            width: 80%;
+            margin: 20px auto;
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            color: #333;
+        }
+        pre {
+            background-color: #f0f0f0;
+            padding: 10px;
+            border-radius: 5px;
+            font-size: 16px;
+            border: 1px solid #ddd;
+            margin-top: 20px;
+            overflow-x: auto;
+        }
+        footer {
+            text-align: center;
+            padding: 10px;
+            background-color: #333;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Como usar o E-mail de Serviço Nacional de Aprendizagem Industrial com leitores de tela</h1>
+    </header>
+
+    <div class="container">
+        <h2>SQL de exemplo</h2>
+        <p>Veja abaixo alguns exemplos de SQL:</p>
+
+        <h3>Criar tabela</h3>
+        <pre>
+CREATE TABLE nome_tabela (
+    id INT PRIMARY KEY,
+    nome VARCHAR(100)
+);
+        </pre>
+
+        <h3>Alterar tabela</h3>
+        <pre>
+ALTER TABLE nome_tabela ADD email VARCHAR(100);
+        </pre>
+
+        <h3>Remover coluna</h3>
+        <pre>
+ALTER TABLE nome_tabela DROP COLUMN email;
+        </pre>
+
+        <h3>Ver estrutura da tabela</h3>
+        <pre>
+DESCRIBE nome_tabela;
+        </pre>
+
+        <h3>Inserir dados</h3>
+        <pre>
+INSERT INTO nome_tabela (id, nome) VALUES (1, 'João');
+        </pre>
+
+        <h3>Atualizar dados</h3>
+        <pre>
+UPDATE nome_tabela SET nome = 'Maria' WHERE id = 1;
+        </pre>
+
+        <h3>Deletar dados</h3>
+        <pre>
+DELETE FROM nome_tabela WHERE id = 1;
+        </pre>
+
+        <h3>Condições (filtros)</h3>
+        <pre>
+SELECT * FROM nome_tabela WHERE nome = 'Maria';
+SELECT * FROM nome_tabela WHERE idade > 18 AND cidade = 'SP';
+SELECT * FROM nome_tabela WHERE NOT nome = 'João';
+        </pre>
+
+        <h3>Buscar por padrão</h3>
+        <pre>
+SELECT * FROM nome_tabela WHERE nome LIKE 'Ma%';
+        </pre>
+
+        <h3>Consultar dados</h3>
+        <pre>
+SELECT * FROM nome_tabela;
+        </pre>
+
+        <h3>Junção entre tabelas</h3>
+        <pre>
+SELECT a.nome, b.salario
+FROM funcionarios a
+JOIN salarios b ON a.id = b.funcionario_id;
+        </pre>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Serviço Nacional de Aprendizagem Industrial. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>
